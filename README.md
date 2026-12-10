@@ -1,144 +1,50 @@
-# Plan del PAP — Diseño Publicitario · IDC
+# Plan TAP — Diseño Publicitario · IDC
 
-> **Gía oficial interactiva** para la formulación del Proyecto de Aplicación Profesional (PAP) en el Programa de Estudios de Diseño Publicitario del Instituto de Educación Superior Público Diseño y Comunicación (IDC), Lima, Perú.
+`index.html` es una aplicación web de una sola página para formular el Plan del Trabajo de Aplicación Profesional (TAP) del Programa de Estudios de Diseño Publicitario del Instituto de Educación Superior Público "Diseño y Comunicación" (IDC), Lima. Base normativa: Ley N.° 30512, D.S. N.° 010-2017-MINEDU, R.V.M. N.° 103-2022-MINEDU y Memorando Múltiple N.° 05/JUI/IDC/2025-II.
 
----
+## Versión 2027-1 (diciembre de 2026)
 
-## Descripción
-
-`index.html` es una **aplicación web de una sola página (SPA)** que integra:
-
-- Documentación institucional completa del PAP (plan, normativa, fichas por línea, apéndices).
-- Un **generador de documentos Word (.docx)** que produce el Plan del PAP listo para presentar a la Coordinación del Programa, sin necesidad de instalación ni servidor.
-- Contenido visual interactivo: gráficos Chart.js, tarjetas 3D flip, acordeones colapsibles, barra de progreso de lectura y soporte PWA.
-
-El proyecto fue desarrollado bajo los lineamientos del **Memorando Múltiple N° 05-JUI-IDC-2025-II** y articula la **Ley N° 30512**, las Condiciones Básicas de Calidad (CBC) y las cinco líneas de investigación aprobadas para el programa.
-
----
-
-## Características principales
-
-| Función | Detalle |
+| Cambio | Detalle |
 |---|---|
-| 📋 Marco normativo | Ley N° 30512, D.S. N° 010-2017-MINEDU, R.V.M. N° 103-2022-MINEDU, APA 7.ª ed. |
-| 🔬 Líneas de investigación | DP-L1 a DP-L5 con fichas técnicas, objetivos modelo y metodología por fases |
-| 🧭 Líneas transversales | 6 ejes institucionales obligatorios en cada proyecto |
-| 📝 Formulario PAP | 10 secciones validadas con contadores de palabras y alertas de prospectiva |
-| 📄 Generador Word | Exporta `.docx` con portada, cuerpo, tablas, cronograma y apéndices |
-| 📊 Gráficos comparativos | Distribución por capítulo (pie) e indicadores de calidad (radar) con Chart.js |
-| 🃏 Apéndices flip 3D | Tarjetas A–J con descripción y estado (obligatorio/recomendado) |
-| 📱 PWA | Instalable en dispositivos móviles y de escritorio |
-| ♿ Accesibilidad | Roles ARIA, `focus-visible`, contraste institucional y soporte para impresión |
-
----
-
-## Tecnologías utilizadas
-
-| Tecnología | Versión | Uso |
-|---|---|---|
-| HTML5 / CSS3 / JavaScript | — | Base de la aplicación |
-| [Bootstrap](https://getbootstrap.com/) | 5.3.3 | Sistema de grillas y componentes responsivos |
-| [Chart.js](https://www.chartjs.org/) | 4.4.4 | Gráficos interactivos (pie y radar) |
-| [docx.js](https://docx.js.org/) | (CDN) | Generación de archivos Word desde el navegador |
-| Google Fonts | — | Bricolage Grotesque, Manrope, JetBrains Mono |
-
-> No requiere Node.js, frameworks ni dependencias adicionales. Toda la lógica corre en el navegador del cliente.
-
----
-
-## Estructura del documento
-
-```
-index.html
-├── HEADER sticky         — Logo IDC + navegación por secciones
-├── HERO                  — Título, estadísticas clave (5 líneas, 6 transversales, 10 secciones)
-├── 01 Presentación       — Diferencia Plan vs. Informe final, modalidades
-├── 02 Marco normativo    — 6 instrumentos legales y directrices internas
-├── 03 Líneas transversales — 6 ejes institucionales obligatorios
-├── 04 Estructura general — 4 secciones del PAP (I–IV)
-├── 05 Esquema del Plan   — 10 secciones del documento inicial
-├── 06 Taxonomía de Bloom — Verbos sugeridos por nivel cognitivo
-├── 07 Justificación      — 4 criterios: trascendencia, magnitud, vulnerabilidad, factibilidad
-├── 08 Plan vs. Informe   — Tabla comparativa + gráficos Chart.js
-├── 09 Fichas DP (L1–L5)  — Fichas técnicas colapsibles por línea de investigación
-├── 10 Normativa APA      — Tablas de citación y jerarquía de encabezados
-├── 11 Apéndices (A–J)    — Tarjetas 3D flip obligatorios/recomendados
-├── 12 Formulario PAP     — Generador de Word (.docx) con validación en tiempo real
-└── FOOTER                — Firmas institucionales (Coordinación + Jefatura de Investigación)
-```
-
----
-
-## Líneas de investigación — Diseño Publicitario
-
-| Código | Línea | Subsector principal |
-|---|---|---|
-| DP-L1 | Publicidad digital e interactividad | Agencias digitales, e-commerce, redes sociales |
-| DP-L2 | Diseño editorial y producción gráfica | Editoriales, imprenta, packaging, revistas |
-| DP-L3 | Comunicación visual para el desarrollo social | ONG, campañas sociales, salud pública |
-| DP-L4 | Estrategia creativa y diseño de campañas | Agencias ATL/BTL, activaciones de marca |
-| DP-L5 | Identidad corporativa y branding | Startups, rebranding, consultoría de marca |
-
----
+| Simulador de casos | 100 casos ficticios, 20 por línea (DP-L1 a DP-L5). Cada caso completa todos los campos. Las cifras llevan la marca «dato simulado». |
+| Campos de la matriz TAP | Lugar de portada, ORCID y DNI del asesor, DNI de cada integrante, declaración de uso de IA (nivel AIAS, herramientas, tareas asistidas, declarante, DNI y enlace al reglamento). |
+| Cronograma | Editor de Gantt de 5 meses con casillas; el documento imprime ■ en los meses marcados. |
+| Presupuesto | Editor de partidas (categoría, descripción, cantidad, costo) con total automático. |
+| Ayudas | Botón «?» junto a cada campo. Abre un cuadro de diálogo con: qué es, cómo llenarlo, ejemplo y errores frecuentes (28 entradas). |
+| Salida Word | `.docx` con la estructura de la matriz: portada con logotipo, declaración de IA, índice automático (campo TOC), nota institucional, secciones 1–10, tabla de firmas, encabezado y pie institucionales, paleta 0099D0 / DAE9F7 / 7D6608. |
+| Salida LaTeX | `.zip` con `plan-tap.tex`, `logo-idc.jpg` y `LEEME.txt`. Reproduce el formato del Word: Times 12 pt, interlineado 1,5, márgenes 35/20/20/20 mm, mismas tablas, colores, encabezado y pie. |
+| Matriz en blanco | Botones «Plantilla Word en blanco» y «Plantilla LaTeX en blanco» con los marcadores de la matriz. |
+| Logotipo | Si `Logo_IDC.png` o `Logo_IDC - copia.jpg` no están junto a `index.html`, la página usa una copia embebida. |
 
 ## Uso
 
-1. **Abrir** `index.html` directamente en cualquier navegador moderno (Chrome, Firefox, Edge, Safari).
-2. Navegar por las secciones usando la barra superior o el scroll.
-3. Completar el **formulario PAP** (sección 12) con los datos del proyecto.
-4. Hacer clic en **"Generar Plan"** para descargar el documento Word institucional.
+1. Abrir `index.html` en un navegador actual (Chrome, Edge, Firefox, Safari).
+2. En la sección 12, completar el formulario o cargar un caso del simulador.
+3. Pulsar «Documento Word (.docx)» o «Documento LaTeX (.zip)».
+4. Word: al abrir, aceptar la actualización de campos para generar el índice.
+5. LaTeX: compilar `plan-tap.tex` con pdfLaTeX dos veces, o subir el `.zip` a Overleaf (New Project › Upload Project).
 
-> ⚠️ Para que el logotipo aparezca correctamente en el encabezado, los archivos `LogoIDC.png` y `LogoIDC - copia.jpg` deben estar en la misma carpeta que `index.html`.
+Campos obligatorios: título, semestre o año de egreso, línea de investigación, línea transversal, asesor, nivel AIAS, problema general, objetivo general, descripción técnica y al menos un integrante.
 
----
+## Paquetes LaTeX requeridos
 
-## Estructura de archivos esperada
+babel (spanish), newtxtext o mathptmx, helvet, microtype, amssymb, textcomp, geometry, setspace, graphicx, xcolor (table), tabularx, array, fancyhdr, titlesec, enumitem, ragged2e, hyperref. Si `spanish.ldf` no está instalado, el documento compila sin babel y conserva el título «Contenido».
+
+## Verificación realizada
+
+- Los 100 casos y la plantilla en blanco compilan con pdfLaTeX sin errores.
+- Los `.docx` generados abren con python-docx y LibreOffice.
+- Sin errores de JavaScript en Chromium (prueba automatizada de carga de caso, ayudas, cuatro descargas y restauración del borrador).
+
+## Archivos
 
 ```
 /
 ├── index.html
-├── LogoIDC.png
-└── LogoIDC - copia.jpg
+├── README.md
+├── Logo_IDC.png            (opcional)
+└── Logo_IDC - copia.jpg    (opcional)
 ```
-
----
-
-## Generador de documentos Word
-
-El formulario (sección 12) genera un archivo `.docx` con:
-
-- **Portada** con datos institucionales, título, línea de investigación, autores y asesor.
-- **10 secciones** del Plan: título, programa, integrantes, formulación del problema, objetivos, justificación, descripción técnica, cronograma, presupuesto y referencias bibliográficas.
-- **Tablas** de integrantes, verbos de Bloom, cronograma de Gantt y presupuesto.
-- **Nota institucional** y firmas con DNI.
-- **Encabezado y pie de página** con nombre del programa y numeración.
-
-### Campos obligatorios del formulario
-
-- Título del trabajo (máx. 25 palabras)
-- Año de egreso
-- Línea de investigación (DP-L1 a DP-L5)
-- Línea transversal institucional
-- Al menos un integrante con matrícula, nombre, teléfono y correo
-- Asesor del proyecto
-- Problema general
-- Objetivo general
-- Descripción técnica (máx. 300 palabras)
-
----
-
-## Marco normativo
-
-| Instrumento | Alcance |
-|---|---|
-| Ley N° 30512 | Investigación aplicada e innovación como modalidad de titulación (Art. 21) |
-| D.S. N° 010-2017-MINEDU | Reglamento de la Ley N° 30512 |
-| R.V.M. N° 103-2022-MINEDU | Condiciones Básicas de Calidad (CBC) para IES Tecnológicos |
-| Lineamientos Académicos Generales | Organización curricular, perfiles de egreso y titulación |
-| Normas APA, 7.ª edición | Citación y referencias bibliográficas |
-| Memorando Múltiple N° 05-JUI-IDC-2025-II | Aprobación de 20 líneas de investigación institucionales |
-
----
 
 ## Responsables institucionales
 
@@ -147,9 +53,4 @@ El formulario (sección 12) genera un archivo `.docx` con:
 | Coordinación del Programa de Estudios | Dis. Javier Mendivez Laura |
 | Jefatura de la Unidad de Investigación | Mg. Mario Quiroz Martínez |
 
----
-
-## Licencia y créditos
-
-Documento de uso institucional interno. Todos los derechos reservados.  
-**Instituto de Educación Superior Público Diseño y Comunicación (IDC)** — Lima, Perú, 2026.
+Documento de uso institucional interno. Instituto de Educación Superior Público "Diseño y Comunicación" (IDC), Lima, Perú, 2026.
